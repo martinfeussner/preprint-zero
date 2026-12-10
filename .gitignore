@@ -1,0 +1,20 @@
+# Editor and operating system files
+.DS_Store
+Thumbs.db
+*~
+*.swp
+*.swo
+*.tmp
+
+# LaTeX build files
+*.aux
+*.blg
+*.fdb_latexmk
+*.fls
+*.synctex.gz
+*.toc
+
+# Python caches
+__pycache__/
+*.pyc
+.pytest_cache/
