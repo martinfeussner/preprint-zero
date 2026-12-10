@@ -10,7 +10,9 @@ I use this open research archive to share my manuscripts, reports and early find
 
 ### 2026
 
-No contributions yet.
+- **[Small Potatoes Before Doomsday: AI-Generated Cryptanalysis of Digital Signature Schemes](2026/001-small-potatoes-before-doomsday/manuscript.pdf)** · 2026-12-10
+
+  Twenty version- and interface-scoped cryptanalytic results; the predominantly AI-generated paper links to [public attack evidence](https://github.com/martinfeussner/ePrint-Signature-Audit/tree/1dfd7b9b2684259d9d6ef554d3b94c149c8ec105) and discloses the absence of independent human technical verification.
 
 ---
 
